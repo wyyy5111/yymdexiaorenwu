@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心晴屿·脑机计划</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">心晴屿</span>
+                <span class="logo-icon">☀️</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#login" class="nav-link" data-page="login">登岛入口</a></li>
+                <li><a href="#classification" class="nav-link" data-page="classification">岛屿身份卡</a></li>
+                <li><a href="#home" class="nav-link active" data-page="home">心晴屿主岛</a></li>
+                <li><a href="#functions" class="nav-link" data-page="functions">岛屿功能站</a></li>
+                <li><a href="#therapy" class="nav-link" data-page="therapy">晴雨诊疗站</a></li>
+                <li><a href="#healing" class="nav-link" data-page="healing">岛屿疗愈站</a></li>
+                <li><a href="#profile" class="nav-link" data-page="profile">我的岛屿小屋</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主容器 -->
+    <main class="main-container">
+        <!-- 登录注册页面 -->
+        <section id="login-page" class="page hidden">
+            <div class="login-container">
+                <div class="login-section">
+                    <div class="login-header">
+                        <h1 class="page-title">登岛入口</h1>
+                        <div class="cloud-decoration"></div>
+                    </div>
+                    
+                    <div class="login-form">
+                        <div class="input-group cloud-input">
+                            <input type="text" placeholder="输入登岛账号/手机号" class="form-input">
+                            <span class="input-icon">👤</span>
+                        </div>
+                        <div class="input-group cloud-input">
+                            <input type="password" placeholder="输入密码" class="form-input">
+                            <span class="password-toggle">☁️</span>
+                        </div>
+                        <div class="error-message hidden">
+                            <span class="rain-icon">💧</span>
+                            <span class="error-text">登岛信息有误，请重新输入</span>
+                        </div>
+                        
+                        <div class="button-group">
+                            <button class="btn btn-primary">登岛</button>
+                            <a href="#" class="forgot-link">忘记密码 <small>迷路指南</small></a>
+                            <button class="btn btn-secondary">新岛民注册 🌱</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="register-section hidden">
+                    <div class="register-header">
+                        <h2>成为心晴屿新岛民</h2>
+                        <div class="wave-divider"></div>
+                    </div>
+                    
+                    <div class="register-form">
+                        <div class="input-group">
+                            <input type="text" placeholder="手机号" class="form-input">
+                        </div>
+                        <div class="input-group verification-group">
+                            <input type="text" placeholder="验证码" class="form-input">
+                            <div class="cloud-countdown">60s后重发</div>
+                        </div>
+                        <div class="input-group">
+                            <input type="password" placeholder="设置密码" class="form-input">
+                        </div>
+                        
+                        <div class="agreement-group">
+                            <label class="island-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                阅读并同意《心晴屿隐私守护公约》
+                            </label>
+                        </div>
+                        
+                        <button class="btn btn-success">确认登岛公约 🕊️</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 用户分类页面 -->
+        <section id="classification-page" class="page hidden">
+            <div class="classification-container">
+                <div class="page-header">
+                    <h1 class="page-title">填写你的岛屿身份卡</h1>
+                    <div class="island-outline"></div>
+                </div>
+                
+                <div class="classification-grid">
+                    <div class="island-card">
+                        <h3>性别选择</h3>
+                        <div class="gender-options">
+                            <label class="option-item">
+                                <input type="radio" name="gender" value="male">
+                                <span class="option-icon">🌊</span>
+                                <span class="option-text">男</span>
+                            </label>
+                            <label class="option-item">
+                                <input type="radio" name="gender" value="female">
+                                <span class="option-icon">🌸</span>
+                                <span class="option-text">女</span>
+                            </label>
+                            <label class="option-item">
+                                <input type="radio" name="gender" value="other">
+                                <span class="option-icon">☁️</span>
+                                <span class="option-text">不愿透露</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="island-card">
+                        <h3>年龄选择</h3>
+                        <select class="leaf-select">
+                            <option>18岁以下 - 幼苗期</option>
+                            <option>18-25岁 - 青芽期</option>
+                            <option>26-35岁 - 成长期</option>
+                            <option>36-50岁 - 茂盛期</option>
+                            <option>50岁以上 - 智慧期</option>
+                        </select>
+                    </div>
+                    
+                    <div class="island-card">
+                        <h3>职业选择</h3>
+                        <div class="profession-grid">
+                            <div class="profession-item">
+                                <span class="profession-icon">📚🌱</span>
+                                <span>学生</span>
+                            </div>
+                            <div class="profession-item">
+                                <span class="profession-icon">💼☁️</span>
+                                <span>企业职员</span>
+                            </div>
+                            <div class="profession-item">
+                                <span class="profession-icon">✈️🌊</span>
+                                <span>自由职业者</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="user-type-section">
+                        <div class="type-card sunny-type">
+                            <div class="type-icon">☀️🌿</div>
+                            <h3>晴空优化者</h3>
+                            <p>在岛屿上提升日常效率，让专注与平静如晴空般持久</p>
+                        </div>
+                        <div class="type-card rainy-type">
+                            <div class="type-icon">🌂💡</div>
+                            <h3>雨后守护者</h3>
+                            <p>若情绪遇'阴雨'（焦虑/抑郁），在这里获取数据支持的'晴雨指南'</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-primary save-btn">保存并进入心晴屿 ☀️</button>
+            </div>
+        </section>
+
+        <!-- 首页 -->
+        <section id="home-page" class="page">
+            <div class="home-container">
+                <!-- 晴空监测区 -->
+                <div class="sky-monitoring-section">
+                    <div class="section-header">
+                        <h2>晴空监测区</h2>
+                        <div class="cloud-flow"></div>
+                    </div>
+                    <div class="brainwave-display">
+                        <div class="wave-container">
+                            <canvas id="brainwaveCanvas" class="wave-canvas"></canvas>
+                            <div class="wave-legend">
+                                <span class="wave-type alpha">α波 - 平静光束</span>
+                                <span class="wave-type beta">β波 - 专注光束</span>
+                                <span class="wave-type theta">θ波 - 创意光束</span>
+                            </div>
+                        </div>
+                        <div class="wave-controls">
+                            <button class="control-btn telescope-btn">🔭 晴空详情</button>
+                            <button class="control-btn music-btn">🎵🌊 生成岛屿乐章</button>
+                            <button class="control-btn share-btn">✈️☁️ 分享</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 情绪星云区 -->
+                <div class="emotion-cloud-section">
+                    <div class="section-header">
+                        <h2>情绪星云区</h2>
+                        <div class="star-decoration"></div>
+                    </div>
+                    <div class="emotion-display">
+                        <div class="cloud-words">
+                            <div class="emotion-cloud calm">平静</div>
+                            <div class="emotion-cloud happy">愉悦</div>
+                            <div class="emotion-cloud focused">专注</div>
+                            <div class="emotion-cloud anxious">焦虑</div>
+                            <div class="emotion-cloud relaxed">放松</div>
+                        </div>
+                        <div class="emotion-nebula">
+                            <div class="nebula-visualization"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 时光日记区 -->
+                <div class="time-diary-section">
+                    <div class="section-header">
+                        <h2>时光日记区</h2>
+                    </div>
+                    <div class="island-calendar">
+                        <div class="calendar-header">
+                            <button class="nav-btn prev-month">‹</button>
+                            <h3 class="current-month">2024年1月</h3>
+                            <button class="nav-btn next-month">›</button>
+                        </div>
+                        <div class="calendar-grid">
+                            <!-- 日历将通过JavaScript生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 功能页面 -->
+        <section id="functions-page" class="page hidden">
+            <div class="functions-container">
+                <div class="page-header">
+                    <h1 class="page-title">岛屿功能站</h1>
+                    <div class="plant-divider"></div>
+                </div>
+                
+                <div class="function-grid">
+                    <div class="function-cabin basic-functions">
+                        <h3>基础功能小木屋</h3>
+                        <div class="cabin-grid">
+                            <div class="function-item">
+                                <div class="function-icon">🧠🔭</div>
+                                <h4>晴空专注力检测</h4>
+                                <p>观测注意力光束，生成实时晴空报告</p>
+                            </div>
+                            <div class="function-item">
+                                <div class="function-icon">😊☁️</div>
+                                <h4>情绪云朵检测</h4>
+                                <p>识别当前情绪云朵类型，支持快速/深度观测</p>
+                            </div>
+                            <div class="function-item">
+                                <div class="function-icon">👤🍃</div>
+                                <h4>我的岛屿名片</h4>
+                                <p>编辑个人信息，更新岛屿身份</p>
+                            </div>
+                            <div class="function-item">
+                                <div class="function-icon">📊🌊</div>
+                                <h4>岛屿数据日志</h4>
+                                <p>查看专注力、情绪云朵历史记录</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="function-cabin advanced-functions">
+                        <h3>高级功能列表</h3>
+                        <div class="function-list">
+                            <div class="function-row">
+                                <span class="function-icon">📈☁️</span>
+                                <div class="function-info">
+                                    <h4>情绪云朵曲线</h4>
+                                    <p>追踪情绪云朵随时间的变化轨迹</p>
+                                </div>
+                            </div>
+                            <div class="function-row">
+                                <span class="function-icon">📊☀️</span>
+                                <div class="function-info">
+                                    <h4>专注力光束曲线</h4>
+                                    <p>记录专注力光束的起伏规律</p>
+                                </div>
+                            </div>
+                            <div class="function-row">
+                                <span class="function-icon">🔗🌊☀️</span>
+                                <div class="function-info">
+                                    <h4>云朵与光束关联分析</h4>
+                                    <p>解析情绪云朵对专注力光束的影响</p>
+                                </div>
+                            </div>
+                            <div class="function-row">
+                                <span class="function-icon">📋🌂</span>
+                                <div class="function-info">
+                                    <h4>晴雨诊疗指南</h4>
+                                    <p>基于数据提供情绪'晴雨'参考建议</p>
+                                </div>
+                            </div>
+                            <div class="function-row">
+                                <span class="function-icon">📄✉️</span>
+                                <div class="function-info">
+                                    <h4>岛屿成长报告</h4>
+                                    <p>生成专注力与情绪成长报告，支持导出收藏</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 诊疗页面 -->
+        <section id="therapy-page" class="page hidden">
+            <div class="therapy-container">
+                <div class="page-header">
+                    <h1 class="page-title">晴雨诊疗站</h1>
+                    <div class="umbrella-decoration"></div>
+                </div>
+                
+                <div class="therapy-content">
+                    <div class="diagnosis-section umbrella-card">
+                        <h3>诊疗建议展示区</h3>
+                        <div class="assessment-result">
+                            <div class="weather-status">
+                                <span class="weather-icon">☀️</span>
+                                <span class="status-text">当前岛屿天气：晴朗稳定</span>
+                            </div>
+                            <div class="suggestions">
+                                <div class="suggestion-item">
+                                    <span class="suggestion-icon">☀️</span>
+                                    <p>保持当前的专注力光束强度，建议每2小时进行5分钟岛屿散步</p>
+                                </div>
+                                <div class="suggestion-item">
+                                    <span class="suggestion-icon">🌱</span>
+                                    <p>情绪云朵状态良好，可尝试深度冥想增强内心平静</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="risk-warning">
+                            <div class="warning-icon">🌂🏥</div>
+                            <p>本'晴雨指南'仅为数据参考，非医疗诊断！若'阴雨'持续，请及时前往正规医院'专业晴雨站'（精神心理科）就诊</p>
+                            <button class="btn btn-secondary">附近晴雨站查询</button>
+                        </div>
+                    </div>
+                    
+                    <div class="history-section">
+                        <h3>历史诊疗记录</h3>
+                        <div class="record-list">
+                            <div class="record-envelope">
+                                <div class="record-header">
+                                    <span class="date-icon">📅☁️</span>
+                                    <span class="record-date">2024-01-15</span>
+                                </div>
+                                <div class="record-summary">
+                                    当日岛屿天气：平静（☀️），专注力光束：良好
+                                </div>
+                                <div class="record-actions">
+                                    <button class="action-btn open-envelope">📧 查看详情</button>
+                                    <button class="action-btn close-envelope">📪 删除记录</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 感知式治疗页面 -->
+        <section id="healing-page" class="page hidden">
+            <div class="healing-container">
+                <div class="page-header">
+                    <h1 class="page-title">岛屿疗愈站</h1>
+                    <div class="wave-pattern"></div>
+                </div>
+                
+                <div class="healing-content">
+                    <div class="work-reminder-section leaf-card">
+                        <div class="section-title">
+                            <span class="title-icon">⏰☀️</span>
+                            <h3>工作/学习提醒设置</h3>
+                        </div>
+                        
+                        <div class="reminder-settings">
+                            <div class="trigger-conditions">
+                                <h4>触发条件</h4>
+                                <label class="condition-item">
+                                    <input type="checkbox">
+                                    <span>专注力光束低于60分（注意力分散）</span>
+                                </label>
+                                <label class="condition-item">
+                                    <input type="checkbox">
+                                    <span>情绪云朵变为'阴雨'（焦虑值＞70分）</span>
+                                </label>
+                                <label class="condition-item">
+                                    <input type="checkbox">
+                                    <span>连续在岛屿工作1小时后</span>
+                                </label>
+                            </div>
+                            
+                            <div class="reminder-methods">
+                                <h4>提醒方式</h4>
+                                <div class="method-options">
+                                    <label class="method-item">
+                                        <input type="checkbox">
+                                        <span class="method-icon">☁️📳</span>
+                                        <span>设备震动</span>
+                                    </label>
+                                    <label class="method-item">
+                                        <input type="checkbox">
+                                        <span class="method-icon">💡</span>
+                                        <span>设备亮灯</span>
+                                    </label>
+                                </div>
+                                <div class="reminder-text">
+                                    <input type="text" placeholder="岛屿提醒：该抬头看看晴空啦～" class="form-input">
+                                </div>
+                            </div>
+                            
+                            <div class="suggestion-content">
+                                <h4>建议内容</h4>
+                                <label class="suggestion-item">
+                                    <input type="checkbox">
+                                    <span>60秒伸展锻炼 = 在岛屿上散步伸展</span>
+                                </label>
+                                <label class="suggestion-item">
+                                    <input type="checkbox">
+                                    <span>5分钟深呼吸 = 跟着海浪节奏深呼吸</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="sleep-assistance-section cloud-card">
+                        <div class="section-title">
+                            <span class="title-icon">🌙🌊</span>
+                            <h3>睡眠助眠设置</h3>
+                        </div>
+                        
+                        <div class="sleep-settings">
+                            <div class="trigger-conditions">
+                                <h4>触发条件</h4>
+                                <label class="condition-item">
+                                    <input type="checkbox">
+                                    <span>检测到睡前情绪'多云'（焦虑）</span>
+                                </label>
+                                <div class="time-selector">
+                                    <label>固定时间：</label>
+                                    <div class="moon-clock">
+                                        <input type="time" value="22:00">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="assistance-methods">
+                                <h4>助眠方式</h4>
+                                <div class="sound-options">
+                                    <div class="sound-item">
+                                        <span class="sound-icon">🌊</span>
+                                        <span>白噪音</span>
+                                        <button class="preview-btn">🔊🌊 预览</button>
+                                    </div>
+                                    <div class="sound-item">
+                                        <span class="sound-icon">🌧️</span>
+                                        <span>雨声</span>
+                                        <button class="preview-btn">🔊🌊 预览</button>
+                                    </div>
+                                    <div class="sound-item">
+                                        <span class="sound-icon">🎵⭐</span>
+                                        <span>轻音乐</span>
+                                        <button class="preview-btn">🔊🌊 预览</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="duration-options">
+                                    <h5>播放时长</h5>
+                                    <label class="duration-item">
+                                        <input type="radio" name="duration" value="15">
+                                        <span>15分钟 - 新月</span>
+                                    </label>
+                                    <label class="duration-item">
+                                        <input type="radio" name="duration" value="30">
+                                        <span>30分钟 - 上弦月</span>
+                                    </label>
+                                    <label class="duration-item">
+                                        <input type="radio" name="duration" value="60">
+                                        <span>60分钟 - 满月</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="action-buttons">
+                            <button class="btn btn-primary">保存疗愈方案 🌱</button>
+                            <button class="btn btn-secondary">重置疗愈设置 ☁️</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 个人页面 -->
+        <section id="profile-page" class="page hidden">
+            <div class="profile-container">
+                <div class="page-header cabin-roof">
+                    <h1 class="page-title">我的岛屿小屋</h1>
+                    <div class="roof-decoration"></div>
+                </div>
+                
+                <div class="profile-content">
+                    <div class="basic-info-section window-card">
+                        <h3>基本信息</h3>
+                        <div class="user-info">
+                            <div class="avatar-section">
+                                <div class="avatar-frame">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDAiIGN5PSI0MCIgcj0iNDAiIGZpbGw9IiNGRkY4RjAiLz4KPGNpcmNsZSBjeD0iNDAiIGN5PSIzMCIgcj0iMTIiIGZpbGw9IiM2NkJCNkEiLz4KPHBhdGggZD0iTTIwIDY1QzIwIDU1IDI5IDQ1IDQwIDQ1UzYwIDU1IDYwIDY1IiBmaWxsPSIjNjZCQjZBIi8+Cjwvc3ZnPgo=" alt="用户头像" class="avatar">
+                                </div>
+                                <div class="name-tag">
+                                    <span class="username">岛屿居民</span>
+                                    <span class="name-icon">🏷️</span>
+                                </div>
+                            </div>
+                            
+                            <div class="stats-section">
+                                <div class="stat-item">
+                                    <span class="stat-icon">📅☁️</span>
+                                    <div class="stat-info">
+                                        <span class="stat-value">28</span>
+                                        <span class="stat-label">累计使用天数</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-icon">🔍☀️</span>
+                                    <div class="stat-info">
+                                        <span class="stat-value">156</span>
+                                        <span class="stat-label">本月检测次数</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="edit-btn">装修小屋 🔨</button>
+                        </div>
+                    </div>
+                    
+                    <div class="privacy-security-section">
+                        <h3>隐私安全</h3>
+                        <div class="setting-list">
+                            <div class="setting-item">
+                                <span class="setting-icon">🔒☁️</span>
+                                <div class="setting-info">
+                                    <h4>岛屿隐私守护</h4>
+                                    <p>管理岛屿信息查看与删除权限</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                            <div class="setting-item">
+                                <span class="setting-icon">🛡️☀️</span>
+                                <div class="setting-info">
+                                    <h4>登岛安全中心</h4>
+                                    <p>修改登岛密码、绑定手机号、注销岛屿账号</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                            <div class="setting-item">
+                                <span class="setting-icon">📄🌊</span>
+                                <div class="setting-info">
+                                    <h4>重温岛屿公约</h4>
+                                    <p>查看信息收集与守护规则</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="auxiliary-settings-section">
+                        <h3>辅助设置</h3>
+                        <div class="setting-list">
+                            <div class="setting-item">
+                                <span class="setting-icon">✉️☁️</span>
+                                <div class="setting-info">
+                                    <h4>岛屿消息箱</h4>
+                                    <p>设置岛屿推送消息类型</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                            <div class="setting-item">
+                                <span class="setting-icon">📱🌊</span>
+                                <div class="setting-info">
+                                    <h4>岛屿设备管理</h4>
+                                    <p>查看/解绑已绑定的脑电设备（岛屿监测仪）</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                            <div class="setting-item">
+                                <span class="setting-icon">🎨☀️🌙</span>
+                                <div class="setting-info">
+                                    <h4>岛屿肤色切换</h4>
+                                    <p>晴空肤色（浅色，默认）</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="help-center-section service-station">
+                        <h3>岛屿服务站</h3>
+                        <div class="setting-list">
+                            <div class="setting-item">
+                                <span class="setting-icon">❓☁️</span>
+                                <div class="setting-info">
+                                    <h4>岛屿迷路指南</h4>
+                                    <p>解答登岛与使用中的常见问题</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                            <div class="setting-item">
+                                <span class="setting-icon">💬🌊</span>
+                                <div class="setting-info">
+                                    <h4>岛屿服务台</h4>
+                                    <p>反馈问题或寻求登岛帮助</p>
+                                </div>
+                                <span class="arrow">›</span>
+                            </div>
+                            <div class="setting-item">
+                                <span class="setting-icon">🏠☀️</span>
+                                <div class="setting-info">
+                                    <h4>心晴屿介绍</h4>
+                                    <p>查看岛屿版本、开发团队故事</p>
+                                </div>
+                                <div class="update-btn">
+                                    <button class="btn btn-small">岛屿升级 🚀☁️</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
